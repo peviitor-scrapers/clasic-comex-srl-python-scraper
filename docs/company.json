@@ -1,0 +1,13 @@
+{
+  "id": "3947263",
+  "company": "CLASIC COMEX SRL",
+  "brand": null,
+  "status": "activ",
+  "location": [
+    "Oradea"
+  ],
+  "website": [],
+  "career": [],
+  "scraperFile": "https://github.com/peviitor-scrapers/clasic-comex-srl-python-scraper/actions/workflows/job-seeker-ro-spider.yml",
+  "lastScraped": "2026-12-03T15:35:45Z"
+}

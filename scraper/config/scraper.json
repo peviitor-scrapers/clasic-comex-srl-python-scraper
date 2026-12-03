@@ -1,0 +1,17 @@
+{
+  "source": "9to5.ro",
+  "apiBase": "https://api.peviitor.ro/v1",
+  "sourceApi": "https://www.9to5.ro/wp-json/wp/v2/job-listings",
+  "searchTerms": [
+    "CLASIC COMEX",
+    "CLASIC"
+  ],
+  "companyId": "7134",
+  "companyName": "CLASIC COMEX SRL",
+  "jobDetailsPrefix": "https://www.9to5.ro/loc-de-munca/",
+  "maxAgeDays": 180,
+  "expiredMarkers": [
+    "n9-anunt-expirat"
+  ],
+  "userAgent": "clasic-comex-srl-python-scraper"
+}
